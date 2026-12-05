@@ -60,3 +60,10 @@ Change default Wi-Fi credentials before sharing or deploying the project. Avoid 
 ## Project Author
 
 Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
+
+
+## Circuit Diagram
+
+![AI-Thinker ESP32-CAM programming and power schematic](circuit/esp32-cam-web-server-programming.svg)
+
+[Open the SVG schematic](circuit/esp32-cam-web-server-programming.svg)
