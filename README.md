@@ -67,3 +67,34 @@ Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering st
 ![AI-Thinker ESP32-CAM programming and power schematic](circuit/esp32-cam-web-server-programming.svg)
 
 [Open the SVG schematic](circuit/esp32-cam-web-server-programming.svg)
+
+## AI-Thinker ESP32-CAM GPIO Pin Mapping
+
+The following assignments are copied from `esp32_cam_web_server.ino` and refer to the AI-Thinker ESP32-CAM camera interface.
+
+| Camera signal | ESP32-CAM GPIO |
+|---|---:|
+| PWDN | 32 |
+| RESET | Not connected (-1) |
+| XCLK | 0 |
+| SIOD / SCCB SDA | 26 |
+| SIOC / SCCB SCL | 27 |
+| Y9 / D7 | 35 |
+| Y8 / D6 | 34 |
+| Y7 / D5 | 39 |
+| Y6 / D4 | 36 |
+| Y5 / D3 | 21 |
+| Y4 / D2 | 19 |
+| Y3 / D1 | 18 |
+| Y2 / D0 | 5 |
+| VSYNC | 25 |
+| HREF | 23 |
+| PCLK | 22 |
+
+**Programming UART:** USB-to-TTL TX → U0R/RX0, USB-to-TTL RX → U0T/TX0, GND → GND, and a regulated 5V input to the board's 5V pin as supported by the board. IO0 is held to GND only while entering upload mode, then disconnected before normal boot. Verify the exact board revision and adapter voltage before connecting.
+
+## Real-Time Working Images
+
+The following project photo was uploaded to this repository and is presented as a hardware/project image.
+
+![ESP32-CAM project hardware photo](WhatsApp%20Image%202026-12-04%20at%2011.11.47%20PM.jpeg)
