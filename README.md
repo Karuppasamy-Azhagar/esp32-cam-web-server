@@ -59,7 +59,7 @@ Change default Wi-Fi credentials before sharing or deploying the project. Avoid 
 
 ## Project Author
 
-Karuppasamy Azhagar — Electronics and Communication Engineering graduate.
+Karuppasamy Azhagar — Second-Year B.E. Electronics and Communication Engineering Student.
 
 
 ## Circuit Diagram
@@ -95,6 +95,6 @@ The following assignments are copied from `esp32_cam_web_server.ino` and refer t
 
 ## Real-Time Working Images
 
-The following project photo was uploaded to this repository and is presented as a hardware/project image.
+Original project hardware photograph from the working prototype.
 
-![ESP32-CAM project hardware photo](WhatsApp%20Image%202026-12-04%20at%2011.11.47%20PM.jpeg)
+![ESP32-CAM real-time project working image](REAL%20TIME%20IMAGES%20(7).jpeg)
