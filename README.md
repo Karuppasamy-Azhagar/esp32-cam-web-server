@@ -59,7 +59,7 @@ Change default Wi-Fi credentials before sharing or deploying the project. Avoid 
 
 ## Project Author
 
-Karuppasamy Azhagar — Second-Year Electronics and Communication Engineering student.
+Karuppasamy Azhagar — Electronics and Communication Engineering graduate.
 
 
 ## Circuit Diagram
