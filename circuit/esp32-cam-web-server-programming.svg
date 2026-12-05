@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+<defs><style>
+.bg{fill:#f4f7fb}.panel{fill:#fff;stroke:#c8d3e1;stroke-width:2}.board{fill:#17324d;stroke:#0c2033;stroke-width:3}.mod{fill:#edf4fb;stroke:#54718e;stroke-width:3}
+.h1{font:700 34px Arial;fill:#12263a}.sub{font:18px Arial;fill:#526579}.head{font:700 22px Arial;fill:#12263a}.pin{font:700 18px Arial;fill:#12263a}.small{font:16px Arial;fill:#40566b}.white{font:700 22px Arial;fill:#fff}.red{stroke:#d94141;stroke-width:5;fill:none}.black{stroke:#263746;stroke-width:5;fill:none}.green{stroke:#15966a;stroke-width:5;fill:none}.blue{stroke:#2878c7;stroke-width:5;fill:none}.orange{stroke:#d88925;stroke-width:5;fill:none}
+</style></defs>
+<rect class="bg" width="1500" height="900"/>
+<text class="h1" x="65" y="70">ESP32-CAM WEB SERVER — PROGRAMMING / POWER SCHEMATIC</text>
+<text class="sub" x="65" y="105">AI-Thinker ESP32-CAM • OV2640 camera module (board-mounted) • USB-to-TTL programming adapter</text>
+<rect class="panel" x="55" y="145" width="1390" height="630" rx="22"/>
+<!-- TTL -->
+<rect class="mod" x="140" y="300" width="340" height="330" rx="18"/>
+<text class="head" x="310" y="345" text-anchor="middle">USB-TO-TTL ADAPTER</text>
+<text class="small" x="310" y="375" text-anchor="middle">3.3V UART logic • regulated 5V output</text>
+<rect x="180" y="410" width="260" height="175" rx="12" fill="#dce8f2" stroke="#54718e" stroke-width="2"/>
+<text class="pin" x="205" y="450">5V</text><text class="pin" x="205" y="485">GND</text><text class="pin" x="205" y="520">TXD</text><text class="pin" x="205" y="555">RXD</text>
+<!-- cam -->
+<rect class="board" x="850" y="265" width="440" height="390" rx="20"/>
+<text class="white" x="1070" y="315" text-anchor="middle">AI-THINKER ESP32-CAM</text>
+<rect x="940" y="350" width="260" height="160" rx="14" fill="#dce8f2" stroke="#54718e" stroke-width="3"/>
+<circle cx="1070" cy="430" r="62" fill="#243f5a" stroke="#7290aa" stroke-width="6"/>
+<circle cx="1070" cy="430" r="36" fill="#101b2a" stroke="#9bb2c8" stroke-width="5"/>
+<text class="pin" x="890" y="555" fill="#fff">5V</text><text class="pin" x="890" y="590" fill="#fff">GND</text><text class="pin" x="1185" y="555" fill="#fff">U0R / RX0</text><text class="pin" x="1185" y="590" fill="#fff">U0T / TX0</text>
+<text x="1070" y="625" text-anchor="middle" style="font:16px Arial;fill:#dce9f5">OV2640 camera connects to the board's camera socket</text>
+<!-- connections -->
+<path class="red" d="M480 430 H650 V555 H850"/>
+<path class="black" d="M480 465 H680 V590 H850"/>
+<path class="blue" d="M480 520 H720 V555 H850"/>
+<path class="green" d="M480 555 H750 V590 H850"/>
+<text class="small" x="555" y="410">5V → 5V</text><text class="small" x="565" y="485">GND → GND</text>
+<text class="small" x="675" y="540">TXD → U0R / RX0</text><text class="small" x="700" y="615">RXD → U0T / TX0</text>
+<!-- boot -->
+<rect class="panel" x="170" y="690" width="1160" height="60" rx="12"/>
+<text class="head" x="200" y="728">FLASH MODE:</text>
+<path class="orange" d="M410 720 H520"/>
+<text class="small" x="545" y="728">Connect IO0 to GND before upload; remove IO0–GND after upload, then reset the board.</text>
+<text class="small" x="75" y="820">Power: use a stable regulated 5V supply with adequate current capacity. Adapter TX/RX are crossed as shown.</text>
+<text class="small" x="75" y="850">This schematic shows programming connections only; camera signal pins are routed internally on the AI-Thinker module.</text>
+</svg>
